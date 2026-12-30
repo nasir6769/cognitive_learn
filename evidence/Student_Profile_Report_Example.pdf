@@ -1,0 +1,98 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4361 >>
+stream
+0.09 0.25 0.35 rg 0 751 595 91 re f
+BT /F2 18 Tf 1 1 1 rg 1 0 0 1 49 808 Tm (CognitiveLearn DSA) Tj ET
+BT /F2 13 Tf 1 1 1 rg 1 0 0 1 49 783 Tm (Overall learning profile) Tj ET
+BT /F1 9 Tf 0.77 0.9 0.9 rg 1 0 0 1 49 766 Tm (Consented submissions only | Individual local learner) Tj ET
+0.84 0.89 0.92 RG 49 46 m 546 46 l S
+BT /F1 8 Tf 0.38 0.46 0.52 rg 1 0 0 1 49 32 Tm (Local learning prototype | 30 Dec 2026 | Page 1/2) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 701 Tm (Overview) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 683 Tm (Submissions: 1 | Direct problems solved: 1/40 | Independent passes: 1) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 659 Tm (Seven evidence indicators) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 641 Tm (Conceptual understanding: Insufficient evidence) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 626 Tm (Evidence 1/3 minimum; Direct tasks solved; assistance tracked separately.) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 611 Tm (Retention: Insufficient evidence) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 596 Tm (Evidence 0/2 minimum; New tasks unlocked after seven days.) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 581 Tm (Application: Insufficient evidence) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 566 Tm (Evidence 0/2 minimum; Independent transfer tasks solved.) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 551 Tm (Efficiency: 1/1 aligned) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 536 Tm (Evidence 1/2 minimum; Automatic target alignment on latest accepted coached tasks; 1 tasks) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 521 Tm (timed. Pattern checks do not prove exact Big-O.) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 506 Tm (Error handling: Insufficient evidence) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 491 Tm (Evidence 0/2 minimum; Previously tagged direct tasks later solved.) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 476 Tm (Learning progression: Insufficient evidence) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 461 Tm (Evidence 0/3 minimum; Percentage-point change between two distinct-task groups.) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 446 Tm (Consistency & independence: Insufficient evidence) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 431 Tm (Evidence 1/3 minimum; Tasks solved without platform hints in the past seven days.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 407 Tm (Topic-wise performance) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 389 Tm (Arrays: 1/8 solved | 1 attempted | 1 independent | 1 submissions) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 374 Tm (Strings: 0/8 solved | 0 attempted | 0 independent | 0 submissions) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 359 Tm (Linked Lists: 0/8 solved | 0 attempted | 0 independent | 0 submissions) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 344 Tm (Stacks: 0/8 solved | 0 attempted | 0 independent | 0 submissions) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 329 Tm (Trees: 0/8 solved | 0 attempted | 0 independent | 0 submissions) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 305 Tm (Question-by-question record) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 287 Tm (Two Sum \(Arrays\): 1 tries | best 100.0%) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 272 Tm (Accepted | 5/5 tests | No prior platform hint | median 6.958 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 257 Tm (Your result matched 5 of 5 executed cases.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 242 Tm (Coach: Target-aligned solution | next focus: Distinct indices and pair sums) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 218 Tm (Personal learning plan) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 200 Tm (Target-aligned latest coaching results: 1/1 | challenge solves: 0/10) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 185 Tm (Recommended next: Subarray Sum Equals K - Harder than the current question; applies related) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 170 Tm (skills in a more demanding task.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 146 Tm (Recommended next step) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 128 Tm (Continue direct practice. A recurring same-index pattern requires evidence from two distinct) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 113 Tm (problems.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 924 >>
+stream
+0.09 0.25 0.35 rg 0 751 595 91 re f
+BT /F2 18 Tf 1 1 1 rg 1 0 0 1 49 808 Tm (CognitiveLearn DSA) Tj ET
+BT /F2 13 Tf 1 1 1 rg 1 0 0 1 49 783 Tm (Overall learning profile) Tj ET
+BT /F1 9 Tf 0.77 0.9 0.9 rg 1 0 0 1 49 766 Tm (Consented submissions only | Individual local learner) Tj ET
+0.84 0.89 0.92 RG 49 46 m 546 46 l S
+BT /F1 8 Tf 0.38 0.46 0.52 rg 1 0 0 1 49 32 Tm (Local learning prototype | 30 Dec 2026 | Page 2/2) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 701 Tm (Interpretation) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 683 Tm (Efficiency times are shown within each question; do not compare unrelated tasks or infer) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 668 Tm (Big-O from tiny inputs. Percentages reflect evidence only, not validated psychological) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 653 Tm (measures. This is a local prototype, not a real student learning outcome study.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000004875 00000 n 
+0000005011 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+5986
+%%EOF

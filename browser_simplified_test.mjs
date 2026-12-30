@@ -1,0 +1,31 @@
+const {chromium}=await import("playwright").catch(()=>import("../CognitiveLearn_Repo_Review/node_modules/playwright/index.mjs"));
+import assert from "node:assert/strict";
+const browser=await chromium.launch({channel:"chrome",headless:true});
+try {
+ const page=await browser.newPage({viewport:{width:1440,height:1000},acceptDownloads:true});
+ const errors=[];page.on("pageerror",e=>errors.push(e.message));
+ await page.goto("http://127.0.0.1:8035/",{waitUntil:"networkidle"});
+ await page.getByRole("button",{name:"Question analysis",exact:true}).click();
+ await page.getByRole("heading",{name:"Question-by-question analysis"}).waitFor();
+ await page.getByRole("link",{name:"Download question PDF"}).waitFor();
+ await page.locator(".coach-card").waitFor();
+ assert.equal(await page.locator(".qa-card").count(),0);
+ assert.equal(await page.getByText("PER-QUESTION EVIDENCE",{exact:true}).count(),0);
+ const download=page.waitForEvent("download");
+ await page.getByRole("link",{name:"Download question PDF"}).click();
+ assert((await download).suggestedFilename().endsWith(".pdf"));
+ await page.getByRole("button",{name:"Open in practice →"}).click();
+ await page.getByRole("textbox",{name:"C++ solution body"}).fill("for(int i=0;i<a.size();i++){for(int j=i+1;j<a.size();j++){if(a[i]+a[j]==k)return {i,j};}}return {-1,-1};");
+ await page.getByRole("button",{name:"Submit solution",exact:true}).click();
+ await page.getByRole("heading",{name:"Correct, optimize or review",exact:true}).waitFor({timeout:25000});
+ await page.getByRole("link",{name:"Download question PDF"}).waitFor();
+ assert.equal(await page.locator(".qa-card").count(),0);
+ assert.equal(await page.getByText("PER-QUESTION EVIDENCE",{exact:true}).count(),0);
+ await page.locator(".coach-card").scrollIntoViewIfNeeded();
+ await page.screenshot({path:"evidence/10-simplified-coaching.png",fullPage:true});
+ await page.getByRole("button",{name:"Learning profile",exact:true}).click();
+ await page.getByRole("link",{name:"Download overall profile PDF"}).waitFor();
+ await page.getByRole("heading",{name:"Personal learning plan"}).waitFor();
+ assert.deepEqual(errors,[]);
+ console.log("PASS: evidence card absent in both views; verdict, optimization coach, question PDF and overall profile retained.");
+}finally{await browser.close()}

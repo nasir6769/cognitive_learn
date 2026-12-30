@@ -1,0 +1,129 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4668 >>
+stream
+0.09 0.25 0.35 rg 0 751 595 91 re f
+BT /F2 18 Tf 1 1 1 rg 1 0 0 1 49 808 Tm (CognitiveLearn DSA) Tj ET
+BT /F2 13 Tf 1 1 1 rg 1 0 0 1 49 783 Tm (Question analysis) Tj ET
+BT /F1 9 Tf 0.77 0.9 0.9 rg 1 0 0 1 49 766 Tm (Two Sum | Arrays) Tj ET
+0.84 0.89 0.92 RG 49 46 m 546 46 l S
+BT /F1 8 Tf 0.38 0.46 0.52 rg 1 0 0 1 49 32 Tm (Local learning prototype | 30 Dec 2026 | Page 1/2) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 701 Tm (Two Sum) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 683 Tm (Concept: Distinct indices and pair sums) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 668 Tm (Reference complexity: O\(n\) average, O\(n\) space \(target only; not a measured Big-O\).) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 653 Tm (Recorded submissions: 2 | accepted: 1 | best: 100.0%) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 629 Tm (Selected submission) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 611 Tm (Wrong answer | 1/5 tests | No prior platform hint | median 2.042 us) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 587 Tm (Saved submitted function body) Tj ET
+BT /F1 9 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 569 Tm (return {-1,-1};) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 555 Tm (4 of 5 executed cases did not match the expected result. The exact logical cause is not) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 540 Tm (established.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 525 Tm (Next step: Try two indices i and j with j > i; check a[i]+a[j]==k. If no valid pair exists,) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 510 Tm (return {-1,-1}.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 495 Tm (Reviewed guidance: Try two indices i and j with j > i; check a[i]+a[j]==k. If no valid pair) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 480 Tm (exists, return {-1,-1}.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 456 Tm (Personalized solution coach) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 438 Tm (Fix and practice) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 423 Tm (Correctness comes first; address the observed failure before optimizing.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 408 Tm (Detected approach: Unclassified approach) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 393 Tm (Correct failing cases - Distinct indices and pair sums) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 378 Tm (Evidence: 4 test cases returned incorrect output; exact logical cause not proven.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 363 Tm (Improve: Try two indices i and j with j > i; check a[i]+a[j]==k. If no valid pair exists,) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 348 Tm (return {-1,-1}.) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 333 Tm (Make the approach explicit - Distinct indices and pair sums) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 318 Tm (Evidence: The code did not match a reviewed hash-based pattern.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 303 Tm (Improve: Use a single pass plus a map of previously seen values, then explain why the lookup) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 288 Tm (is valid.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 273 Tm (- For a[i] + a[j] = k, find the complement k - a[j] among earlier indices.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 258 Tm (- Walk through [2,7,11,15], k=9: store 2 at index 0; at index 1, look for 9-7=2 and return) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 243 Tm ([0,1].) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 228 Tm (- Use unordered_map<int,int> to map a previous value to its index. Check the complement) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 213 Tm (BEFORE inserting the current value.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 198 Tm (- Test repeated values, one element equal to half the target, negative values and no pair.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 183 Tm (Resubmit. A one-pass hash lookup targets expected O\(n\) time.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 159 Tm (Recommended practice) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 141 Tm (Linear search | Foundation | Practice lookup and distinct positions before returning to the) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 126 Tm (current question.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 111 Tm (Pair Difference | Intermediate | Practice lookup and distinct positions before returning to) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 96 Tm (the current question.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 81 Tm (Pair Budget | Intermediate | Practice lookup and distinct positions before returning to the) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3756 >>
+stream
+0.09 0.25 0.35 rg 0 751 595 91 re f
+BT /F2 18 Tf 1 1 1 rg 1 0 0 1 49 808 Tm (CognitiveLearn DSA) Tj ET
+BT /F2 13 Tf 1 1 1 rg 1 0 0 1 49 783 Tm (Question analysis) Tj ET
+BT /F1 9 Tf 0.77 0.9 0.9 rg 1 0 0 1 49 766 Tm (Two Sum | Arrays) Tj ET
+0.84 0.89 0.92 RG 49 46 m 546 46 l S
+BT /F1 8 Tf 0.38 0.46 0.52 rg 1 0 0 1 49 32 Tm (Local learning prototype | 30 Dec 2026 | Page 2/2) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 710 Tm (current question.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 695 Tm (Pattern-based review and test evidence; not a proof of 100% optimality. Runtime depends on) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 680 Tm (hardware and input.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 656 Tm (Measured efficiency) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 638 Tm (Median solve: 2.042 us | maximum: 3.125 us | completed: 5 cases) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 623 Tm (Timing excludes compilation, input parsing, process startup and output. Small cases are) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 608 Tm (noisy; wrong answers do not establish correct efficiency.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 593 Tm (Submitted body: 1 nonblank lines, 0 loop keywords, 0 if keywords, 1 return keywords. These) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 578 Tm (counts do not prove complexity.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 554 Tm (Case-by-case evidence) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 536 Tm (Case 1: Wrong answer | 3.125 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 59 521 Tm (Public input: [2, 7, 11, 15] | k: 9) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 59 506 Tm (Expected: 0 1 | actual: -1 -1) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 491 Tm (Case 2: Wrong answer | 2.084 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 476 Tm (Case 3: Accepted | 1.792 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 461 Tm (Case 4: Wrong answer | 1.833 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 446 Tm (Case 5: Wrong answer | 2.042 us) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 422 Tm (Seven evidence dimensions) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 404 Tm (Conceptual understanding: 20.0% executed-test accuracy, not mastery.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 389 Tm (Retention: Requires a genuine delayed new task.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 374 Tm (Application: Requires an unfamiliar transfer task.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 359 Tm (Efficiency: median 2.042 us; target O\(n\) average, O\(n\) space) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 344 Tm (Error handling: Recovered after failure) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 329 Tm (Progression: 80.0 percentage points, first vs latest scored attempt) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 314 Tm (Independence: No independent pass recorded.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 290 Tm (Recent question history) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 272 Tm (30 Dec 00:45 | Accepted | 5/5 tests | Hint used | median 5.292 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 257 Tm (30 Dec 00:45 | Wrong answer | 1/5 tests | No prior platform hint | median 2.042 us) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 233 Tm (Interpretation) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 215 Tm (This is an educational record. Test results and platform evidence do not diagnose ability,) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 200 Tm (motivation, or intelligence. Hidden inputs are not printed. Only a consented saved function) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 185 Tm (body can appear in this individual report.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000005182 00000 n 
+0000005318 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+9126
+%%EOF

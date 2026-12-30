@@ -1,0 +1,9 @@
+.venv/
+node_modules/
+learning.sqlite3
+.pgdata/
+.pgsocket/
+__pycache__/
+*.log
+.pgdata_initial_ascii/
+evidence/*.log

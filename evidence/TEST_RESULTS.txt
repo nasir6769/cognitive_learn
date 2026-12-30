@@ -1,0 +1,17 @@
+Student-only version:
+React/Vite build passed. No instructor navigation, separate manual-review endpoints or history endpoint exposed. Automatic target alignment and real timed attempts determine the efficiency evidence.
+Five focused API test groups (profile, model validation, adaptive coach) passed after role removal. Prior expanded reference suite: all 54 C++ tasks accepted in controlled tests; judge unchanged in this revision.
+Actual Chrome/PostgreSQL: only Practice, Learning profile, Question analysis tabs; optimized Two Sum accepted; harder exercise suggested; automatic Efficiency displayed 1/1 aligned; question and overall PDF downloads tested.
+Example PDFs and screenshots contain synthetic test data only. Existing learner records remain untouched.
+
+Practice/history update: new API test verified two exact source snapshots, sample omission, selected-attempt PDF, exact hash-bound legacy recovery, revocation clearing code, and no source in aggregate endpoint. Actual separate Chromium/PostgreSQL test verified stale draft ignored, prior wrong/correct source available, old coaching and PDF, navigation reset and full page reload reset. Profile/model and adaptive-coach regression groups passed. Live existing attempt records preserved; no excluded consent records restored.
+
+UI refresh: final React/Vite build passed. Chromium + separate PostgreSQL demo verified correct brute-force -> hash map -> target-aligned recommendation, personal profile, saved source, clean practice on re-entry and mobile viewport without horizontal overflow. Actual browser captures used in the 27-slide updated presentation. Student database unchanged.
+
+Professional theme: final React/Vite production build passed. Isolated browser test confirmed dark/light appearance, saved theme preference across full reload, actual optimized C++ submission, profile and saved source, fresh Practice re-entry, and no horizontal overflow at 390px. Initial isolated run experienced one local C++ process timeout; identical-input rerun passed. Final accent-only CSS polish rebuilt successfully. No backend or user data changed.
+
+Student accounts and full-width portal (Dec 30):
+- SQLite and PostgreSQL synthetic two-account authentication/ownership tests passed independently. Anonymous API denied; duplicate email/wrong password handled; salted hashes/session revocation confirmed; B cannot access A's history, PDF or AI coaching; same request ID stays isolated; B's consent revocation leaves A unaffected.
+- Chrome real local PostgreSQL browser regression passed: register A, solve with C++17, view saved code, sign out, register B (empty history), sign in A, reload and recover A's own history; full-width 1920px and 390px mobile, no browser errors.
+- Existing test_app (5), test_coach (3), test_question_analysis (2), and test_saved_history (1) passed, including all 54 reference solutions.
+- Live /health 200 and anonymous /api/profile 401 on usual local port 8029. Original anonymous tables preserved, not assigned.

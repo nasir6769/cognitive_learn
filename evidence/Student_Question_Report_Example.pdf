@@ -1,0 +1,118 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4612 >>
+stream
+0.09 0.25 0.35 rg 0 751 595 91 re f
+BT /F2 18 Tf 1 1 1 rg 1 0 0 1 49 808 Tm (CognitiveLearn DSA) Tj ET
+BT /F2 13 Tf 1 1 1 rg 1 0 0 1 49 783 Tm (Question analysis) Tj ET
+BT /F1 9 Tf 0.77 0.9 0.9 rg 1 0 0 1 49 766 Tm (Two Sum | Arrays) Tj ET
+0.84 0.89 0.92 RG 49 46 m 546 46 l S
+BT /F1 8 Tf 0.38 0.46 0.52 rg 1 0 0 1 49 32 Tm (Local learning prototype | 30 Dec 2026 | Page 1/2) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 701 Tm (Two Sum) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 683 Tm (Concept: Distinct indices and pair sums) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 668 Tm (Reference complexity: O\(n\) average, O\(n\) space \(target only; not a measured Big-O\).) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 653 Tm (Recorded submissions: 1 | accepted: 1 | best: 100.0%) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 629 Tm (Latest submission) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 611 Tm (Accepted | 5/5 tests | No prior platform hint | median 6.958 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 596 Tm (Your result matched 5 of 5 executed cases.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 581 Tm (Next step: Explain your approach and test edge cases. Passing tests does not independently) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 566 Tm (verify time complexity or mastery.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 551 Tm (Reviewed guidance: Try two indices i and j with j > i; check a[i]+a[j]==k. If no valid pair) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 536 Tm (exists, return {-1,-1}.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 512 Tm (Personalized solution coach) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 494 Tm (Target-aligned solution) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 479 Tm (Correct on tested inputs; matches a reviewed efficient approach.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 464 Tm (Detected approach: Hash lookup and one scan \(structural evidence\)) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 449 Tm (Explain your solution - Distinct indices and pair sums) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 434 Tm (Evidence: No obvious target-pattern issue was detected in this controlled review.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 419 Tm (Improve: Explain the invariant, edge cases and time/space trade-off; do not treat tests as a) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 404 Tm (mathematical proof.) Tj ET
+BT /F2 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 389 Tm (Larger-input scaling observations:) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 374 Tm (n=128: Accepted; 0.086 ms) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 359 Tm (n=1024: Accepted; 0.449 ms) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 57 344 Tm (n=4096: Accepted; 1.785 ms) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 329 Tm (- Explain the invariant and why the data structure is appropriate.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 314 Tm (- Check a boundary case and articulate the time/space trade-off.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 299 Tm (- Advance to the harder recommended exercise.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 275 Tm (Recommended practice) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 257 Tm (Subarray Sum Equals K | Advanced | Harder than the current question; applies related skills) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 242 Tm (in a more demanding task.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 227 Tm (Longest Distinct Subarray | Stretch | Harder than the current question; applies related) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 212 Tm (skills in a more demanding task.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 197 Tm (Pattern-based review and test evidence; not a proof of 100% optimality. Runtime depends on) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 182 Tm (hardware and input.) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 158 Tm (Measured efficiency) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 140 Tm (Median solve: 6.958 us | maximum: 7.208 us | completed: 5 cases) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 125 Tm (Timing excludes compilation, input parsing, process startup and output. Small cases are) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 110 Tm (noisy; wrong answers do not establish correct efficiency.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 95 Tm (Submitted body: 1 nonblank lines, 1 loop keywords, 1 if keywords, 2 return keywords. These) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 80 Tm (counts do not prove complexity.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 2498 >>
+stream
+0.09 0.25 0.35 rg 0 751 595 91 re f
+BT /F2 18 Tf 1 1 1 rg 1 0 0 1 49 808 Tm (CognitiveLearn DSA) Tj ET
+BT /F2 13 Tf 1 1 1 rg 1 0 0 1 49 783 Tm (Question analysis) Tj ET
+BT /F1 9 Tf 0.77 0.9 0.9 rg 1 0 0 1 49 766 Tm (Two Sum | Arrays) Tj ET
+0.84 0.89 0.92 RG 49 46 m 546 46 l S
+BT /F1 8 Tf 0.38 0.46 0.52 rg 1 0 0 1 49 32 Tm (Local learning prototype | 30 Dec 2026 | Page 2/2) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 701 Tm (Case-by-case evidence) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 683 Tm (Case 1: Accepted | 7.042 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 59 668 Tm (Public input: [2, 7, 11, 15] | k: 9) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 59 653 Tm (Expected: 0 1 | actual: 0 1) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 638 Tm (Case 2: Accepted | 6.584 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 623 Tm (Case 3: Accepted | 7.208 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 608 Tm (Case 4: Accepted | 6.958 us) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 593 Tm (Case 5: Accepted | 5.708 us) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 569 Tm (Seven evidence dimensions) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 551 Tm (Conceptual understanding: 100.0% executed-test accuracy, not mastery.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 536 Tm (Retention: Requires a genuine delayed new task.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 521 Tm (Application: Requires an unfamiliar transfer task.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 506 Tm (Efficiency: median 6.958 us; target O\(n\) average, O\(n\) space) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 491 Tm (Error handling: No failure-to-pass recovery recorded.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 476 Tm (Progression: Needs at least two scored attempts.) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 461 Tm (Independence: Pass with no prior platform hint) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 437 Tm (Recent question history) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 419 Tm (30 Dec 00:38 | Accepted | 5/5 tests | No prior platform hint | median 6.958 us) Tj ET
+BT /F2 13 Tf 0.08 0.42 0.39 rg 1 0 0 1 49 395 Tm (Interpretation) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 377 Tm (This is an educational record. Test results and platform evidence do not diagnose ability,) Tj ET
+BT /F1 10 Tf 0.13 0.21 0.29 rg 1 0 0 1 49 362 Tm (motivation, or intelligence. Hidden inputs and raw source are not printed.) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000462 00000 n 
+0000005126 00000 n 
+0000005262 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+7812
+%%EOF

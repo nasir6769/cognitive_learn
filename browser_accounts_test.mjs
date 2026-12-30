@@ -1,0 +1,51 @@
+const {chromium}=await import("playwright").catch(()=>import("../CognitiveLearn_Repo_Review/node_modules/playwright/index.mjs"));
+import assert from "node:assert/strict";
+const browser=await chromium.launch({channel:"chrome",headless:true});
+try {
+ const page=await browser.newPage({viewport:{width:1920,height:1080},deviceScaleFactor:1});
+ const errors=[];page.on("pageerror",e=>errors.push(e.message));
+ const base="http://127.0.0.1:8041";const stamp=Date.now();
+ const a="browser-a-"+stamp+"@example.test",b="browser-b-"+stamp+"@example.test",password="demo-password-123";
+ const heading=()=>page.getByRole("heading",{name:"Sign in to CognitiveLearn"});
+ const editor=page.getByRole("textbox",{name:"C++ solution body"});
+ await page.goto(base,{waitUntil:"networkidle"});await heading().waitFor();
+ await page.screenshot({path:"evidence/student-login.png"});
+ async function register(name,email){
+   await page.getByRole("button",{name:"Create account",exact:true}).click();
+   await page.getByLabel("Full name").fill(name);
+   await page.getByLabel("Email address").fill(email);
+   await page.locator("input[type=password]").fill(password);
+   await page.getByRole("checkbox").check();
+   await page.getByRole("button",{name:"Create account",exact:true}).click();
+   await editor.waitFor({timeout:10000});
+ }
+ await register("Student A",a);
+ assert.equal(await page.locator("main").evaluate(e=>Math.round(e.getBoundingClientRect().width)),1920);
+ assert.equal(await editor.inputValue(),"return {-1, -1};");
+ await page.screenshot({path:"evidence/student-fullwidth.png"});
+ await editor.fill("unordered_map<int,int> mp; for(int j=0;j<a.size();j++){int target=k-a[j];if(mp.count(target))return {mp[target],j};mp[a[j]]=j;}return {-1,-1};");
+ await page.getByRole("button",{name:"Submit solution",exact:true}).click();
+ await page.getByRole("heading",{name:"Target-aligned solution",exact:true}).waitFor({timeout:30000});
+ await page.getByRole("button",{name:"Question analysis",exact:true}).click();
+ await page.getByLabel("Saved submitted code").waitFor();
+ assert.match(await page.getByLabel("Saved submitted code").textContent(),/unordered_map/);
+ await page.getByRole("button",{name:"Sign out",exact:true}).click();await heading().waitFor();
+ await register("Student B",b);
+ await page.getByRole("button",{name:"Question analysis",exact:true}).click();
+ await page.getByText("Submit a solution with learning analytics enabled to save its code and personalized coaching.").waitFor();
+ assert.equal(await page.getByLabel("Saved submitted code").count(),0);
+ await page.getByRole("button",{name:"Sign out",exact:true}).click();await heading().waitFor();
+ await page.getByLabel("Email address").fill(a);await page.locator("input[type=password]").fill("wrong-password");
+ await page.getByRole("button",{name:"Sign in",exact:true}).click();await page.getByText("Incorrect email or password.").waitFor();
+ await page.locator("input[type=password]").fill(password);
+ await page.getByRole("button",{name:"Sign in",exact:true}).click();await editor.waitFor();
+ await page.reload({waitUntil:"networkidle"});await editor.waitFor();assert.equal(await editor.inputValue(),"return {-1, -1};");
+ await page.getByRole("button",{name:"Question analysis",exact:true}).click();await page.getByLabel("Saved submitted code").waitFor();
+ assert.match(await page.getByLabel("Saved submitted code").textContent(),/unordered_map/);
+ await page.setViewportSize({width:390,height:844});await page.getByRole("button",{name:"Practice",exact:true}).click();await editor.waitFor();
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),390);
+ await page.getByRole("button",{name:"Sign out",exact:true}).click();await heading().waitFor();
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth),390);
+ assert.deepEqual(errors,[]);
+ console.log("Browser PASS: login, registration, real submission, account isolation, logout/relogin, reload, 1920px full width and 390px mobile");
+} finally {await browser.close();}

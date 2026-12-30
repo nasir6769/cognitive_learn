@@ -1,0 +1,38 @@
+const {chromium}=await import("playwright").catch(()=>import("../CognitiveLearn_Repo_Review/node_modules/playwright/index.mjs"));
+import assert from "node:assert/strict";
+const browser=await chromium.launch({channel:"chrome",headless:true});
+try{
+ const page=await browser.newPage({viewport:{width:1440,height:960},deviceScaleFactor:1.5});
+ const errors=[];page.on("pageerror",e=>errors.push(e.message));
+ await page.goto("http://127.0.0.1:8039/",{waitUntil:"networkidle"});
+ assert.equal(await page.locator("html").getAttribute("data-theme"),"dark");
+ const editor=page.getByRole("textbox",{name:"C++ solution body"});
+ await editor.waitFor();
+ assert.equal(await editor.inputValue(),"return {-1, -1};");
+ await editor.fill("unordered_map<int,int> mp;\nfor (int j = 0; j < a.size(); j++) {\n    int target = k - a[j];\n    if (mp.count(target)) return {mp[target], j};\n    mp[a[j]] = j;\n}\nreturn {-1,-1};");
+ await page.getByRole("button",{name:"Submit solution",exact:true}).click();
+ await page.getByRole("heading",{name:"Target-aligned solution",exact:true}).waitFor({timeout:25000});
+ await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:"evidence/professional-dark-practice.png"});
+ await page.getByRole("button",{name:"Learning profile",exact:true}).click();
+ await page.getByRole("heading",{name:"Personal learning plan"}).waitFor();
+ await page.evaluate(()=>window.scrollTo(0,0));await page.screenshot({path:"evidence/professional-dark-profile.png"});
+ await page.getByRole("button",{name:"Switch to light theme"}).click();
+ assert.equal(await page.locator("html").getAttribute("data-theme"),"light");
+ await page.screenshot({path:"evidence/professional-light-profile.png"});
+ await page.reload({waitUntil:"networkidle"});
+ assert.equal(await page.locator("html").getAttribute("data-theme"),"light");
+ assert.equal(await editor.inputValue(),"return {-1, -1};");
+ await page.getByRole("button",{name:"Switch to dark theme"}).click();
+ await page.getByRole("button",{name:"Question analysis",exact:true}).click();
+ await page.getByRole("heading",{name:"Your submitted code",exact:true}).waitFor();
+ assert((await page.getByLabel("Saved submitted code").textContent()).includes("unordered_map"));
+ await page.getByRole("button",{name:"Practice",exact:true}).click();
+ await editor.waitFor();assert.equal(await editor.inputValue(),"return {-1, -1};");
+ await page.setViewportSize({width:390,height:844});
+ await page.waitForTimeout(200);
+ let dims=await page.evaluate(()=>({w:innerWidth,scroll:document.documentElement.scrollWidth}));
+ assert(dims.scroll<=dims.w+2,JSON.stringify(dims));
+ await page.screenshot({path:"evidence/professional-mobile.png",fullPage:true});
+ assert.deepEqual(errors,[]);
+ console.log("PASS: dark and light themes, theme persistence, actual coach submission, profile/history and clean re-entry, mobile no horizontal overflow.");
+}finally{await browser.close()}
